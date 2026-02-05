@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Download UI</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- START SCREEN -->
+    <div class="download-card" id="download-start">
+      <h2>Download File</h2>
+      <p class="file-name">GTA-VI.zip</p>
+      <img src="gtaVI.jpg" alt="GTA VI" />
+      <button class="start-btn">Download</button>
+    </div>
+
+    <!-- PROGRESS SCREEN -->
+    <div class="download-card hidden" id="download-process">
+      <h2>Downloading File</h2>
+      <p class="file-name">GTA-VI.zip</p>
+
+      <div class="progress-container">
+        <div class="progress-bar" id="progressBar"></div>
+      </div>
+
+      <div class="download-info">
+        <span id="progressText">0%</span>
+        <span id="speedText">0 KB/s</span>
+      </div>
+
+      <button id="pause-btn">Pause</button>
+      <button id="cancel-btn">Cancel</button>
+    </div>
+
+    <!-- COMPLETED SCREEN -->
+    <div class="download-card hidden completed" id="download-complete">
+      <img src="gtaVI.jpg" alt="GTA VI" class="completed-img" />
+      <h2>Download Complete</h2>
+      <p class="completed-text">Your file is ready to use</p>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
